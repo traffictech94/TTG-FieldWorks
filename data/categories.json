@@ -1,14 +1,16 @@
 [
-  "Road marking",
   "Traffic signal",
-  "Maintenance",
   "RedLight Camera",
   "ITS Cabainet Ups Power Termination",
-  "LPR Cameras Installation",
+  "LPR Camera",
   "DMV Operation",
   "AQM",
   "ITS Cabinet",
   "Signal Head installation",
   "Cable Pulling",
-  "Push Button for Pedestrian"
+  "Push Button for Pedestrian",
+  "FACC Barrier Gate",
+  "EVPS Preemption System",
+  "Servers",
+  "VVDS Cameras"
 ]

@@ -1,1 +1,6 @@
 ###this document for work follow understads###
+* Pdf add Urls for access fieldwork site
+* Cameras add coordinates and logo,
+* main page date by search 
+* Description consize for Print pdf 
+

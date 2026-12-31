@@ -211,3 +211,9 @@ body.dark .date-menu-panel input{color-scheme:dark}
   .mobile-version{display:none!important}
   .print-report-title .print-version{display:block!important;font-size:10px!important;color:#333!important;font-weight:700!important}
 }
+
+.report-link-stack{display:grid;gap:5px;justify-items:start;min-width:0}
+.report-url{color:#244f80;font-size:10px;text-decoration:underline;text-underline-offset:2px;overflow-wrap:anywhere}
+@media print{
+  .report-url{display:inline;color:#164477!important;font-size:10pt!important;text-decoration:underline!important}
+}

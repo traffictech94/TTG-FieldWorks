@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#111716"><title>Field Log | Traffic Tech</title>
   <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style/styles.css"><link rel="stylesheet" href="style/site.css?v=20261219-2">
+  <link rel="stylesheet" href="style/styles.css"><link rel="stylesheet" href="style/site.css?v=20261219-3">
 </head>
 <body>
   <div class="app-shell">
@@ -46,7 +46,15 @@
           <section class="panel report-feature hidden" id="report-feature"><div class="report-feature-heading"><div class="eyebrow">FIELD HIGHLIGHTS</div><h2>Site photos</h2><p>The first photo from each of the 9 most recent updates with images.</p></div><div class="report-photo-grid" id="report-photo-grid"></div></section>
           <div class="chart-layout"><section class="panel chart-panel"><div class="panel-heading compact"><div><div class="eyebrow">WORK DISTRIBUTION</div><h2>Activity by category</h2><p class="subheading">Where the team has been working.</p></div><span class="chart-unit">UPDATES</span></div><div class="bar-chart" id="category-chart"></div></section><section class="panel chart-panel status-panel"><div class="panel-heading compact"><div><div class="eyebrow">PROGRESS CHECK</div><h2>Status breakdown</h2><p class="subheading">A snapshot of current delivery.</p></div></div><div class="status-chart-wrap"><div class="donut-chart" id="donut-chart"><div><strong id="donut-total">0</strong><small>UPDATES</small></div></div><div class="legend-list" id="status-legend"></div></div></section></div>
           <section class="panel category-progress"><div class="panel-heading compact"><div><div class="eyebrow">CATEGORY PERFORMANCE</div><h2>Completion by work type</h2><p class="subheading">Completed updates as a share of each category.</p></div></div><div class="progress-table" id="progress-table"></div></section><div class="report-footnote">Reports include the first photo from up to nine recent updates in the selected period. Export and choose “Save as PDF” in the print dialog.</div>
-          <footer class="page-footer"><span><b>TTS</b> &nbsp;KSA,Riyadh-Olaya.</span><span>©&nbsp;Copy Right for &nbsp;·&nbsp;VM Nasarudheen SHA</span></footer><div class="print-report-footer"><a class="report-live-link" href="https://traffictech94.github.io/TTS-FieldWorks/" target="_blank" rel="noopener"><svg class="point-hand" viewBox="0 0 64 48" aria-hidden="true"><path d="M5 21c0-3 3-5 6-5h13V9c0-4 6-5 8-1l3 8h20c6 0 7 9 0 10H40l3 4c2 3 0 6-3 7-1 5-5 8-11 8H19c-6 0-10-4-12-9L3 26c-1-3 0-5 2-5z" fill="#ffe600" stroke="#423b14" stroke-width="2.5" stroke-linejoin="round"/><path d="M29 27h11m-15 7h14m-18 6h13" fill="none" stroke="#423b14" stroke-width="2" stroke-linecap="round"/></svg><span><strong>Open the live Field Works gallery ↗</strong><small>Tap or click to view all field updates</small></span></a><span>Developed by <strong>VM Nasarudheen sha</strong></span></div>
+          <footer class="page-footer"><span><b>TTS</b> &nbsp;KSA,Riyadh-Olaya.</span><span>©&nbsp;Copy Right for &nbsp;·&nbsp;VM Nasarudheen SHA</span></footer>
+          <div class="print-report-footer">
+            <div class="report-link-stack"><a class="report-live-link" href="https://traffictech94.github.io/TTG-FieldWorks/index.html" target="_blank" rel="noopener noreferrer">
+              <svg class="point-hand" viewBox="0 0 64 48" aria-hidden="true"><path d="M5 21c0-3 3-5 6-5h13V9c0-4 6-5 8-1l3 8h20c6 0 7 9 0 10H40l3 4c2 3 0 6-3 7-1 5-5 8-11 8H19c-6 0-10-4-12-9L3 26c-1-3 0-5 2-5z" fill="#ffe600" stroke="#423b14" stroke-width="2.5" stroke-linejoin="round"/><path d="M29 27h11m-15 7h14m-18 6h13" fill="none" stroke="#423b14" stroke-width="2" stroke-linecap="round"/></svg>
+              <span><strong>Open the live Field Works gallery ↗</strong><small>Tap or click to view all field updates</small></span>
+            </a>
+            <a class="report-url" href="https://traffictech94.github.io/TTG-FieldWorks/index.html" target="_blank" rel="noopener noreferrer">https://traffictech94.github.io/TTG-FieldWorks/index.html</a></div>
+            <span>Developed by <strong>VM Nasarudheen sha</strong></span>
+          </div>
         </section>
       </section>
     </main>
@@ -56,6 +64,6 @@
   <div class="modal-backdrop hidden" id="detail-modal"><div class="modal detail-modal"><button class="modal-close" data-close="detail-modal" aria-label="Close">×</button><div id="detail-content"></div></div></div>
   <button id="scroll-top" class="scroll-top" type="button" aria-label="Scroll to top" title="Scroll to top" hidden>↑</button>
   <div class="print-login-notice">Sign in to generate a field work report.</div><div class="toast" id="toast"></div>
-  <script src="scripts/manage-menu.js?v=20261214-5"></script><script src="scripts/app.js?v=20261219-2"></script>
+  <script src="scripts/manage-menu.js?v=20261214-5"></script><script src="scripts/report-layout.js?v=20261220-2"></script><script src="scripts/report-pdf.js?v=20261220-2"></script><script src="scripts/app.js?v=20261219-3"></script>
 </body>
 </html>

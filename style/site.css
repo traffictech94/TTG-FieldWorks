@@ -199,3 +199,15 @@ body.dark .date-menu-panel input{color-scheme:dark}
   body:not(.signed-in) .print-report-header,body:not(.signed-in) .print-report-footer{display:none!important}
   body:not(.signed-in):has(#view-insights:not(.hidden)) .print-login-notice{display:block!important;color:#222;font-size:14px}
 }
+
+/* Keep the current revision visible on phones and in exported reports. */
+.mobile-version{display:none}
+.print-version{font-weight:700}
+@media(max-width:760px){
+  .sidebar .mobile-version{display:inline-flex;grid-column:1/-1;justify-self:start;align-items:center;gap:7px;padding:4px 9px;border:1px solid #526059;border-radius:20px;color:#e5eee7;font-size:10px;line-height:1.3}
+  .mobile-version .live-dot{width:7px;height:7px;flex:0 0 7px}
+}
+@media print{
+  .mobile-version{display:none!important}
+  .print-report-title .print-version{display:block!important;font-size:10px!important;color:#333!important;font-weight:700!important}
+}

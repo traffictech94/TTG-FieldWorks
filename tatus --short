@@ -1,0 +1,110 @@
+ Form.xlsx                                        | Bin [31m9531[m -> [32m15053[m bytes
+ Notes.txt                                        |   7 [32m+[m[31m-[m
+ data/categories.json                             |  10 [32m+[m[31m-[m
+ data/hidden-categories.json                      |   5 [32m+[m[31m-[m
+ data/locations.json                              |   3 [32m+[m[31m-[m
+ data/statuses.json                               |   3 [32m+[m[31m-[m
+ docs/Draw-Field-Works-Overview.ps1               | 254 [32m+++++++++++++++++++++++[m
+ docs/Field-Works-Overview.png                    | Bin [31m0[m -> [32m121689[m bytes
+ docs/Make-Project-Brief-Form.ps1                 |  81 [32m++++++++[m
+ docs/Reusable-App-Project-Brief.docx             | Bin [31m0[m -> [32m2757[m bytes
+ docs/Reusable-Field-Work-App-Prompt.md           |  64 [32m++++++[m
+ form.html                                        |   8 [32m+[m[31m-[m
+ index.html                                       |  19 [32m+[m[31m-[m
+ scripts/admin.js                                 |  20 [32m+[m[31m-[m
+ scripts/app.js                                   |  85 [32m+++++++[m[31m-[m
+ scripts/camera-watermark.js                      | 125 [32m+++++++++++[m
+ server.js                                        |   2 [32m+[m[31m-[m
+ style/site.css                                   |  72 [32m+++++++[m
+ uploads/042cd309-9afa-4c6b-b784-1a753d2e8c3b.jpg | Bin [31m0[m -> [32m210091[m bytes
+ uploads/05f24776-11cc-489d-972b-dd96a4f77cb3.jpg | Bin [31m0[m -> [32m188945[m bytes
+ uploads/1106f944-3d82-4e9d-b0d5-ad076da31d84.jpg | Bin [31m0[m -> [32m109614[m bytes
+ uploads/1471b55f-1855-43a6-a5a0-bd5f8b1facd4.jpg | Bin [31m0[m -> [32m198646[m bytes
+ uploads/1bb6467e-35cf-4161-91a8-a2732a942993.jpg | Bin [31m0[m -> [32m88833[m bytes
+ uploads/1f233c19-4d94-475a-bfbf-2fdb85ef3a14.jpg | Bin [31m0[m -> [32m113870[m bytes
+ uploads/27f3a866-2ef7-4d7a-883c-b51dea7c52fe.jpg | Bin [31m0[m -> [32m144707[m bytes
+ uploads/2846e808-b827-4ae6-9793-f1b223f6ab71.jpg | Bin [31m0[m -> [32m115981[m bytes
+ uploads/29587727-663e-4124-a874-63a7c0fadcd1.jpg | Bin [31m0[m -> [32m257681[m bytes
+ uploads/2a1c021b-690b-4288-917d-34edebe39155.jpg | Bin [31m0[m -> [32m257556[m bytes
+ uploads/2a2592e3-0f99-451a-b07b-2899caf061b4.jpg | Bin [31m0[m -> [32m132354[m bytes
+ uploads/2a5fa5a3-7c50-4659-988e-0caf686dbc01.jpg | Bin [31m0[m -> [32m67998[m bytes
+ uploads/34b79bd4-1010-4576-bc06-670022841cd8.jpg | Bin [31m0[m -> [32m308351[m bytes
+ uploads/35b12bb7-8470-452f-9044-defffafba063.jpg | Bin [31m0[m -> [32m172654[m bytes
+ uploads/365af576-94c3-4580-bae3-c56d2e125d58.jpg | Bin [31m0[m -> [32m268025[m bytes
+ uploads/36613d5a-5f30-4c14-a463-d2d11d546480.jpg | Bin [31m0[m -> [32m121326[m bytes
+ uploads/36713643-2061-4b3e-b7c9-1869b8075a57.jpg | Bin [31m0[m -> [32m242167[m bytes
+ uploads/3b23ebf9-17dc-4aca-b068-949497bf8382.jpg | Bin [31m0[m -> [32m380400[m bytes
+ uploads/3c1ea935-e1a8-4350-9b0c-706fa8cd6fbb.jpg | Bin [31m0[m -> [32m250233[m bytes
+ uploads/4829a870-f0a4-4e05-a990-c9c28520dd72.jpg | Bin [31m0[m -> [32m208967[m bytes
+ uploads/4a4d0679-f52b-4efb-b34c-2d8f441fbd43.jpg | Bin [31m0[m -> [32m212377[m bytes
+ uploads/4b9b0a7f-93c2-40c7-924a-1d98d3ea7384.jpg | Bin [31m0[m -> [32m164981[m bytes
+ uploads/4d6be1d8-b3d2-4de9-8fc7-c71cc74da77a.jpg | Bin [31m0[m -> [32m328205[m bytes
+ uploads/50ded58c-ca69-4b9a-977f-7d9cdc7d8ffb.jpg | Bin [31m0[m -> [32m249997[m bytes
+ uploads/524b804e-4dfc-484a-a9d1-13d1b2243fe1.jpg | Bin [31m0[m -> [32m185281[m bytes
+ uploads/54a2f560-5f05-44d3-bd5c-0ef952ea87a5.jpg | Bin [31m0[m -> [32m217141[m bytes
+ uploads/5637c59a-6d10-428a-8327-4a3eb868172a.jpg | Bin [31m0[m -> [32m249997[m bytes
+ uploads/5c0851b4-3897-472d-9b76-f6e56eed5c93.jpg | Bin [31m0[m -> [32m70845[m bytes
+ uploads/6122e35d-71ab-422f-b50c-bebeca1d0419.jpg | Bin [31m0[m -> [32m179302[m bytes
+ uploads/62fcca95-ed14-4621-aa09-623d50f83953.jpg | Bin [31m0[m -> [32m217141[m bytes
+ uploads/66746851-11c1-45c0-8882-45f652ae6965.jpg | Bin [31m0[m -> [32m3183516[m bytes
+ uploads/68a73f31-cca3-44b8-a506-7b9e2d8dd6ba.jpg | Bin [31m0[m -> [32m270116[m bytes
+ uploads/6b6b3751-a7a4-4b56-9518-fd52b070c399.jpg | Bin [31m0[m -> [32m231379[m bytes
+ uploads/6e40e10f-5930-45ff-89d4-32279b68c917.jpg | Bin [31m0[m -> [32m140707[m bytes
+ uploads/6fc1e4f7-9572-479c-b811-ddd9eb99a066.jpg | Bin [31m0[m -> [32m207905[m bytes
+ uploads/7129efac-5888-4dc1-8af2-d7b4a658688f.jpg | Bin [31m0[m -> [32m294341[m bytes
+ uploads/72e3f9f9-e182-4931-8b3f-6da065b84676.jpg | Bin [31m0[m -> [32m2395319[m bytes
+ uploads/739ba7c2-2076-444e-b5ee-c61748a9895a.jpg | Bin [31m0[m -> [32m231472[m bytes
+ uploads/759589e3-ce8d-4698-a876-92ecd340a872.jpg | Bin [31m0[m -> [32m289877[m bytes
+ uploads/782c5c29-7579-406b-9807-8fcdd8f19018.jpg | Bin [31m0[m -> [32m266123[m bytes
+ uploads/79141124-73be-4384-889f-a1976c78c289.jpg | Bin [31m0[m -> [32m196547[m bytes
+ uploads/7ca57e8c-6979-4459-98e4-0c6a6047a198.jpg | Bin [31m0[m -> [32m21604[m bytes
+ uploads/7e0c3ee4-f526-4b1b-a4c6-0681943367bf.jpg | Bin [31m0[m -> [32m433562[m bytes
+ uploads/80756cf0-c045-4eaa-965f-678afc43cedd.jpg | Bin [31m0[m -> [32m284672[m bytes
+ uploads/83462a0f-3534-484f-8d04-729fb081bfa6.jpg | Bin [31m0[m -> [32m206703[m bytes
+ uploads/840375c0-6c8c-408b-9f8d-d928ae25db9d.jpg | Bin [31m0[m -> [32m141078[m bytes
+ uploads/8408dc4e-a71e-4257-bd03-6957708e0a14.jpg | Bin [31m0[m -> [32m3804944[m bytes
+ uploads/851fd2ac-6599-4da7-9f1a-4c55a0a49791.jpg | Bin [31m0[m -> [32m179911[m bytes
+ uploads/856467be-9283-4466-a18a-dad9a7c3cc14.jpg | Bin [31m0[m -> [32m76403[m bytes
+ uploads/85dce7d7-cc68-46bb-becb-48e3627467bd.jpg | Bin [31m0[m -> [32m182145[m bytes
+ uploads/86c9b2b8-4312-4835-8eeb-bda3794198fd.jpg | Bin [31m0[m -> [32m218728[m bytes
+ uploads/87196ec8-5cb3-4a1f-bad4-6d45867c57e6.jpg | Bin [31m0[m -> [32m184801[m bytes
+ uploads/88b36bfd-d8ad-4e38-bd0c-1415a8ad7d22.jpg | Bin [31m0[m -> [32m230497[m bytes
+ uploads/91d1e640-29bb-4773-8255-d8785d341af4.jpg | Bin [31m0[m -> [32m138733[m bytes
+ uploads/935fd53e-de19-49f0-8a1e-4e37a11f848f.jpg | Bin [31m0[m -> [32m160921[m bytes
+ uploads/9885ef1c-6545-4c01-8690-36d835d72bf8.jpg | Bin [31m0[m -> [32m113870[m bytes
+ uploads/a2f20bd2-6b68-4fb9-8c95-1fa125189456.jpg | Bin [31m0[m -> [32m142138[m bytes
+ uploads/a36a955f-7033-4508-b1ee-02b4061ac1b7.jpg | Bin [31m0[m -> [32m210313[m bytes
+ uploads/a5c9d989-83f3-47a7-9a36-fc6d2dd3c3e9.jpg | Bin [31m0[m -> [32m107520[m bytes
+ uploads/ac228fd5-eb5c-4cac-8727-eaaf771d5997.jpg | Bin [31m0[m -> [32m4307099[m bytes
+ uploads/ac4a4d81-3147-4275-8c67-e70ea400f7df.jpg | Bin [31m0[m -> [32m242066[m bytes
+ uploads/ad387728-875c-4eb0-8c6d-cde0cbb7e74e.jpg | Bin [31m0[m -> [32m111770[m bytes
+ uploads/adffd9ff-4742-41b2-9199-877af0fb2d9c.jpg | Bin [31m0[m -> [32m3318026[m bytes
+ uploads/b076eb88-ef64-425e-97d5-be905103ecec.jpg | Bin [31m0[m -> [32m103447[m bytes
+ uploads/b08e093b-e15d-462e-9b1e-473d5aa57bbb.jpg | Bin [31m0[m -> [32m209311[m bytes
+ uploads/b30581d0-f167-4c59-a9fc-d9e85eefe11f.jpg | Bin [31m0[m -> [32m257085[m bytes
+ uploads/b31ae7c5-5c5d-4f6a-ac50-70cdc526d845.jpg | Bin [31m0[m -> [32m158951[m bytes
+ uploads/b58cf3c5-28db-4003-8d1c-416c5b1098bd.jpg | Bin [31m0[m -> [32m130259[m bytes
+ uploads/b58e0451-3a35-400e-94eb-8ae28f56e806.jpg | Bin [31m0[m -> [32m142763[m bytes
+ uploads/b8acc105-9713-4101-a1f3-de1e53de4d83.jpg | Bin [31m0[m -> [32m174812[m bytes
+ uploads/b8e07cfc-a37e-41a6-bcd9-c3671901ea9c.jpg | Bin [31m0[m -> [32m181267[m bytes
+ uploads/c41168bf-8170-4320-ae6d-cc5e3c7e6b60.jpg | Bin [31m0[m -> [32m298953[m bytes
+ uploads/c80fadbd-90bb-418a-8dfc-a1832372575a.jpg | Bin [31m0[m -> [32m298533[m bytes
+ uploads/cadbb3b5-5871-491e-9b7c-e0eedf194f44.jpg | Bin [31m0[m -> [32m260711[m bytes
+ uploads/cb37d17e-9c7c-4f66-8846-da6bbfde937a.jpg | Bin [31m0[m -> [32m147626[m bytes
+ uploads/cfd00cec-729c-48c7-805a-3fd00a182509.jpg | Bin [31m0[m -> [32m170655[m bytes
+ uploads/d39278b6-6f9a-4356-85fb-96678f6f01a2.jpg | Bin [31m0[m -> [32m160271[m bytes
+ uploads/d71501fd-3514-4dac-85d1-7a1d433aab34.jpg | Bin [31m0[m -> [32m352916[m bytes
+ uploads/d96ec850-094e-4450-bb87-6e7f10789562.jpg | Bin [31m0[m -> [32m205121[m bytes
+ uploads/db3c2d97-e3e9-40b4-8e05-9e48a93ccad7.jpg | Bin [31m0[m -> [32m172744[m bytes
+ uploads/db85631a-cf31-4705-bc39-512e9dfa2cfd.jpg | Bin [31m0[m -> [32m208703[m bytes
+ uploads/e0944e1a-bf5c-4ffa-a471-1d64a8ae0041.jpg | Bin [31m0[m -> [32m107456[m bytes
+ uploads/e49f2208-d907-454f-b203-14f45e160053.jpg | Bin [31m0[m -> [32m181099[m bytes
+ uploads/e5f8f7e9-94f6-4a32-af21-045ba050970b.jpg | Bin [31m0[m -> [32m200683[m bytes
+ uploads/e8c6d14a-033e-45c4-b44f-90a88a2a8b18.jpg | Bin [31m0[m -> [32m165809[m bytes
+ uploads/eb9a61b5-8784-4018-9e1d-6fc52a424ebd.jpg | Bin [31m0[m -> [32m2300166[m bytes
+ uploads/ec1a4c26-c23d-47ae-bb79-bbe0ccfbaf95.jpg | Bin [31m0[m -> [32m60429[m bytes
+ uploads/ecda1466-f55b-45b1-9dbf-110ba769cf33.jpg | Bin [31m0[m -> [32m320031[m bytes
+ uploads/f013dc71-2dae-4ce8-a3db-1bf2e7427b8e.jpg | Bin [31m0[m -> [32m2362282[m bytes
+ uploads/f9ab340f-9ac3-40d9-8417-3eb3a86928c2.jpg | Bin [31m0[m -> [32m297877[m bytes
+ uploads/ff59b97a-31b0-44bf-ae46-1193e5f96f84.jpg | Bin [31m0[m -> [32m155857[m bytes
+ 109 files changed, 723 insertions(+), 35 deletions(-)
